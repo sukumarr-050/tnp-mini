@@ -1,0 +1,16 @@
+.course-container{
+display:flex;
+gap:20px;
+justify-content:center;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+.course-card{
+background:white;
+padding:20px;
+width:200px;
+border-radius:10px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+}
